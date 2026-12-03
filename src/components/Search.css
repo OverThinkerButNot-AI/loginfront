@@ -1,0 +1,167 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.shop-container {
+    min-height: 100vh;
+    padding: 50px 7%;
+    background: #f5f7fb;
+    font-family: Arial, sans-serif;
+}
+
+.shop-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.shop-header h1 {
+    font-size: 36px;
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+.shop-header p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.product-icon {
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #dbeafe, #ede9fe);
+}
+
+.product-icon span {
+    font-size: 65px;
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.product-type {
+    display: inline-block;
+    padding: 6px 12px;
+    background: #eff6ff;
+    color: #2563eb;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.product-info h2 {
+    font-size: 20px;
+    color: #1e293b;
+    margin: 15px 0 10px;
+}
+
+.product-description {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 45px;
+}
+
+.product-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.product-bottom h3 {
+    color: #2563eb;
+    font-size: 19px;
+    margin: 0;
+}
+
+.quantity {
+    color: #15803d;
+    background: #dcfce7;
+    padding: 6px 9px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.pagination span {
+    color: #334155;
+    font-size: 15px;
+}
+
+.pagination button {
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.pagination button:hover:not(:disabled) {
+    background: #1d4ed8;
+}
+
+.pagination button:disabled {
+    background: #cbd5e1;
+    cursor: not-allowed;
+}
+
+.loading,
+.no-products {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #64748b;
+    padding: 40px;
+    font-size: 17px;
+}
+
+@media (max-width: 600px) {
+    .shop-container {
+        padding: 30px 15px;
+    }
+
+    .shop-header h1 {
+        font-size: 28px;
+    }
+
+    .pagination {
+        gap: 12px;
+    }
+
+    .pagination button {
+        padding: 10px 13px;
+    }
+}
